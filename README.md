@@ -2,7 +2,7 @@
 命令行待办清单，数据存本地 JSON。
 
 ## 安装
-git clone <仓库地址>  
+git clone https://github.com/SongJiangXiaoYu/TodoCLI.git 
 cd TodoCLI  
 python -m venv .venv  
 .venv\Scripts\activate
